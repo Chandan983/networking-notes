@@ -1,0 +1,49 @@
+name: Daily Networking Notes
+
+on:
+  schedule:
+    # 14:30 UTC = 20:00 (8:00 PM) Asia/Kolkata (IST, UTC+05:30)
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-networking-notes
+  cancel-in-progress: false
+
+jobs:
+  publish-daily-note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Prepare next daily networking note
+        id: prepare
+        run: node .github/scripts/publish-daily-note.mjs
+
+      - name: Commit and push daily note
+        if: steps.prepare.outputs.changed == 'true'
+        env:
+          NOTE_TITLE: ${{ steps.prepare.outputs.note_title }}
+          NOTE_DATE: ${{ steps.prepare.outputs.note_date }}
+        run: |
+          git config user.name "Chandan Patel"
+          git config user.email "chandanpatel70901@gmail.com"
+          git add daily-notes/ upcoming-notes/
+          if git diff --cached --quiet; then
+            echo "No staged changes to commit."
+            exit 0
+          fi
+          git commit -m "Add daily networking note: ${NOTE_TITLE} (${NOTE_DATE})"
+          git pull --rebase origin main
+          git push origin main
