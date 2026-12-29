@@ -5,3 +5,4 @@ Daily notes covering core computer networking concepts, protocols, Linux/firewal
 | Date | Topic | File |
 | --- | --- | --- |
 | 2026-12-28 | OSI 7-Layer Model & TCP/IP Stack | [2026-12-28-osi-and-tcpip-models.md](./2026-12-28-osi-and-tcpip-models.md) |
+| 2026-12-29 | IPv4 Subnetting & CIDR | [2026-12-29-ipv4-subnetting-and-cidr.md](./2026-12-29-ipv4-subnetting-and-cidr.md) |
