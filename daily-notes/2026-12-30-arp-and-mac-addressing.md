@@ -1,6 +1,6 @@
 # ARP & MAC Addressing
 
-**Date:** PENDING · **Track:** Networking Fundamentals
+**Date:** 2026-12-30 · **Track:** Networking Fundamentals
 
 ## Core Concepts
 
