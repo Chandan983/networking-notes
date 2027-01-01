@@ -1,6 +1,6 @@
 # ICMP, Ping & Traceroute
 
-**Date:** 2027-01-01 · **Track:** Networking Fundamentals
+**Date:** 2026-12-31 · **Track:** Networking Fundamentals
 
 ## Core Concepts
 

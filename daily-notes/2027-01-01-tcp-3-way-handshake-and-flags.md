@@ -1,6 +1,6 @@
 # TCP 3-Way Handshake & Flags
 
-**Date:** PENDING · **Track:** Transport Layer
+**Date:** 2027-01-01 · **Track:** Transport Layer
 
 ## Core Concepts
 
