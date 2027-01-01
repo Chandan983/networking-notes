@@ -18,4 +18,4 @@ A structured repository documenting my computer networking learning journey, dai
 
 Daily concise study notes, command references, and key takeaways from my networking coursework live in [`daily-notes/`](./daily-notes/README.md).
 
-New notes from [`upcoming-notes/`](./upcoming-notes/) are published automatically every evening around **8:00 PM IST** (`14:23 UTC`, with a `15:13 UTC` fallback) via the [Daily Networking Notes](.github/workflows/daily-networking-notes.yml) GitHub Actions workflow.
+New notes from [`upcoming-notes/`](./upcoming-notes/) are published automatically every evening around **8:00 PM IST** (`14:23 UTC`, with `15:13 UTC`, `16:47 UTC`, and `01:37 UTC` fallback/catch-up slots) via the [Daily Networking Notes](.github/workflows/daily-networking-notes.yml) GitHub Actions workflow.
